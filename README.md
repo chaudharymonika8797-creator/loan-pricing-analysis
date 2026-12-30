@@ -3,7 +3,7 @@
 **Data:** 10,000 Lending Club loans (OpenIntro, via Rdatasets), issued Jan–Mar 2018
 **Tool:** Microsoft Excel
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Key findings
 - Average rate rose from 6.74% (grade A) to 30.80% (grade G, only 12 loans)
